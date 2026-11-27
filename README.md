@@ -127,7 +127,7 @@ Planned improvements:
 | Member | |
 |---|---|
 | **Arpit Awasthi** | Team leader |
-| **Ashutosh Sharma** | Team Member |
+| **Ashutosh Sharma** | Team Member {Helped design the circuit and the structure of the vest} |
 | Abhishek Kumar | Team member |
 | Neelaksh Thakur | Team member |
 | Yogit | Team member |
